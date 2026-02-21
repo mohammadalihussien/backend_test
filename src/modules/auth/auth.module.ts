@@ -2,12 +2,12 @@ import { Module } from '@nestjs/common';
 import { JwtModule } from '@nestjs/jwt';
 import { PassportModule } from '@nestjs/passport';
 import { ConfigModule, ConfigService } from '@nestjs/config';
-import { AuthController } from '../presentation/auth/auth.controller';
-import { JwtStrategy } from '../presentation/auth/strategies/jwt.strategy';
-import { RegisterUserUseCase } from '../application/auth/use-cases/register-user.use-case';
-import { LoginUserUseCase } from '../application/auth/use-cases/login-user.use-case';
-import { UserRepository } from '../infrastructure/persistence/user.repository';
-import { DatabaseModule } from './database.module';
+import { AuthController } from './presentation/auth.controller';
+import { JwtStrategy } from './presentation/strategies/jwt.strategy';
+import { RegisterUserUseCase } from './application/use-cases/register-user.use-case';
+import { LoginUserUseCase } from './application/use-cases/login-user.use-case';
+import { UserRepository } from './infrastructure/user.repository';
+import { DatabaseModule } from '../../shared/database.module';
 
 @Module({
     imports: [

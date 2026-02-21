@@ -1,7 +1,7 @@
 import { Injectable, ConflictException, Inject } from '@nestjs/common';
-import * as userRepositoryInterface from '../../../domain/user/repositories/user.repository.interface';
-import { User } from '../../../domain/user/entities/user.entity';
-import { Role } from '../../../domain/user/enums/role.enum';
+import * as userRepositoryInterface from '../../domain/repositories/user.repository.interface';
+import { User } from '../../domain/entities/user.entity';
+import { Role } from '../../domain/enums/role.enum';
 import { v4 as uuidv4 } from 'uuid';
 
 export interface RegisterUserDto {

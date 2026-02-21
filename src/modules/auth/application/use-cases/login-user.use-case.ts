@@ -1,6 +1,6 @@
 import { Injectable, UnauthorizedException, Inject } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
-import * as userRepositoryInterface from '../../../domain/user/repositories/user.repository.interface';
+import * as userRepositoryInterface from '../../domain/repositories/user.repository.interface';
 
 export interface LoginUserDto {
     email: string;

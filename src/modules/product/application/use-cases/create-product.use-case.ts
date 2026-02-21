@@ -2,10 +2,10 @@ import {
     Injectable,
     Inject,
 } from '@nestjs/common';
-import * as productRepositoryInterface from '../../../domain/product/repositories/product.repository.interface';
-import * as fileStorageInterface from '../../../domain/common/interfaces/file-storage.interface';
-import { Product } from '../../../domain/product/entities/product.entity';
-import { ProductImage } from '../../../domain/product/value-objects/product-image.value-object';
+import * as productRepositoryInterface from '../../domain/repositories/product.repository.interface';
+import * as fileStorageInterface from '../../../../shared/domain/common/interfaces/file-storage.interface';
+import { Product } from '../../domain/entities/product.entity';
+import { ProductImage } from '../../domain/value-objects/product-image.value-object';
 import { v4 as uuidv4 } from 'uuid';
 
 export interface CreateProductDto {

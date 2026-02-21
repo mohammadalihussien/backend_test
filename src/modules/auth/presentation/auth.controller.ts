@@ -1,7 +1,7 @@
 import { Controller, Post, Body, HttpCode, HttpStatus } from '@nestjs/common';
 import { ApiTags, ApiOperation, ApiResponse, ApiBody } from '@nestjs/swagger';
-import { LoginUserUseCase } from 'src/application/auth/use-cases/login-user.use-case';
-import { RegisterUserUseCase } from 'src/application/auth/use-cases/register-user.use-case';
+import { LoginUserUseCase } from '../application/use-cases/login-user.use-case';
+import { RegisterUserUseCase } from '../application/use-cases/register-user.use-case';
 import { RegisterDto } from './dto/register.dto';
 import { LoginDto } from './dto/login.dto';
 

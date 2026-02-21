@@ -1,10 +1,10 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from './prisma.service';
-import { IUserRepository } from '../../domain/user/repositories/user.repository.interface';
-import { User } from '../../domain/user/entities/user.entity';
-import { Email } from '../../domain/user/value-objects/email.value-object';
-import { Password } from '../../domain/user/value-objects/password.value-object';
-import { Role } from '../../domain/user/enums/role.enum';
+import { PrismaService } from '../../../shared/infrastructure/database/prisma.service';
+import { IUserRepository } from '../domain/repositories/user.repository.interface';
+import { User } from '../domain/entities/user.entity';
+import { Email } from '../domain/value-objects/email.value-object';
+import { Password } from '../domain/value-objects/password.value-object';
+import { Role } from '../domain/enums/role.enum';
 
 @Injectable()
 export class UserRepository implements IUserRepository {

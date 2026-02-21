@@ -5,10 +5,10 @@ import {
     BadRequestException,
     Inject,
 } from '@nestjs/common';
-import * as productRepositoryInterface from '../../../domain/product/repositories/product.repository.interface';
-import * as fileStorageInterface from '../../../domain/common/interfaces/file-storage.interface';
-import { ProductDomainService } from '../../../domain/product/services/product.domain-service';
-import { ProductImage } from '../../../domain/product/value-objects/product-image.value-object';
+import * as productRepositoryInterface from '../../domain/repositories/product.repository.interface';
+import * as fileStorageInterface from '../../../../shared/domain/common/interfaces/file-storage.interface';
+import { ProductDomainService } from '../../domain/services/product.domain-service';
+import { ProductImage } from '../../domain/value-objects/product-image.value-object';
 
 export interface EditProductDto {
     productId: string;

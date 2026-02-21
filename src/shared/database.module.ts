@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { PrismaService } from '../infrastructure/persistence/prisma.service';
+import { PrismaService } from './infrastructure/database/prisma.service';
 
 @Module({
     providers: [PrismaService],

@@ -11,12 +11,12 @@ import {
 } from '@nestjs/common';
 import { FilesInterceptor } from '@nestjs/platform-express';
 import { ApiTags, ApiOperation, ApiResponse, ApiConsumes, ApiBearerAuth, ApiBody, ApiParam } from '@nestjs/swagger';
-import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
-import { RolesGuard } from '../auth/guards/roles.guard';
-import { Roles } from '../auth/decorators/roles.decorator';
-import { Role } from '../../domain/user/enums/role.enum';
-import { CreateProductUseCase } from '../../application/product/use-cases/create-product.use-case';
-import { EditProductUseCase } from '../../application/product/use-cases/edit-product.use-case';
+import { JwtAuthGuard } from '../../auth/presentation/guards/jwt-auth.guard';
+import { RolesGuard } from '../../auth/presentation/guards/roles.guard';
+import { Roles } from '../../auth/presentation/decorators/roles.decorator';
+import { Role } from '../../auth/domain/enums/role.enum';
+import { CreateProductUseCase } from '../application/use-cases/create-product.use-case';
+import { EditProductUseCase } from '../application/use-cases/edit-product.use-case';
 import { CreateProductDto } from './dto/create-product.dto';
 import { EditProductDto } from './dto/edit-product.dto';
 

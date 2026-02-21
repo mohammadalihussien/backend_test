@@ -1,6 +1,6 @@
 import { IsEmail, IsString, MinLength, IsEnum } from 'class-validator';
 import { ApiProperty } from '@nestjs/swagger';
-import { Role } from '../../../domain/user/enums/role.enum';
+import { Role } from '../../domain/enums/role.enum';
 
 export class RegisterDto {
     @ApiProperty({
